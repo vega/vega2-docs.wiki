@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 Vega 2.0 is the first [major release](http://semver.org/) since 1.0 was released in April 2013. Specifications created for previous versions of Vega are largely compatible with v2. However, changes to the specification language have been introduced in order to clarify confusing functionality and support significant new features, such as streaming data and interactive behaviours. This document guides you through the process of upgrading your Vega 1.x specifications to 2.0.
 

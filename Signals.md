@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Signals**
 

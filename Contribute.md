@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 Interested in helping to improve Vega? This page provides a (non-comprehensive) list of ways to contribute. If you're thinking about taking on a sizable project, please post to [Vega discussion group](https://groups.google.com/forum/?fromgroups#!forum/vega-js) so that we can coordinate.
 

@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 This scratchpad lists various scenarios that might be handled by adding support for declarative interaction to Vega as suggested at https://github.com/vega/vega/wiki/Contribute. Some of these interaction techniques are fairly standard and described at: http://en.wikipedia.org/wiki/Interactive_visual_analysis.
 

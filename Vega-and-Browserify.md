@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 When using [browserify](https://github.com/substack/node-browserify) to build your project, bundled with Vega (through `require('vega')` appearing somewhere in your code), you need to account for the fact that Vega is also built with browserify. Otherwise, your browserify build step will fail. That's because browserify'ing Vega requires certain modules from Vega's `devDependencies` to be installed, but those do not get installed by default when you `npm install vega` (or, equivalently, `npm install` with vega in your `package.json`). More info in [this issue](https://github.com/vega/vega/issues/359).
 

@@ -37,7 +37,7 @@ __Vega__ is a _visualization grammar_, a declarative format for creating, saving
 
 | Page                   | Description  |
 | :--------------------- | :------------|
-| [Getting Started Tutorial](https://github.com/vega/vega/wiki/Tutorial/6d0ed4183e22627bf90413853abee781432514f1) | A Vega Bar Chart, Deconstructed.|
+| [Getting Started Tutorial](Tutorial) | A Vega Bar Chart, Deconstructed.|
 | [Interactive Tutorials](http://vega.github.io/vega-tutorials) | Interactive tutorials for learning Vega.|
 | [Debugging Tutorial](http://vega.github.io/vega-tutorials/debugging) | Step-by-step tutorial of Vega's debugging tools.|
 | [[Gallery]]            | A community curated gallery of Vega visualizations.|

@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 Symbols are used in chart marks and legends.  There are six predefined symbol shapes: `circle`, `cross`, `diamond`, `square`, `triangle-up` and `triangle-down`. Custom symbols are specified as [SVG path strings](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths) and are drawn within a unit square, from -0.5 to 0.5 in both the x and y directions. The `size` mark property determines the area, in pixels, of this unit square and thus can be used to scale custom shapes.
 

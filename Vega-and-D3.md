@@ -1,4 +1,4 @@
-**This wiki documents Vega version 2. For Vega 3 documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
+**This wiki documents Vega version 2. For current Vega documentation, see [vega.github.io/vega](https://vega.github.io/vega/).**
 
 A number of great tools for web-based visualization already exist. Principal among them is [D3 (Data-Driven Documents)](http://d3js.org), by Mike Bostock and collaborators at the [Stanford Visualization Group](http://vis.stanford.edu) (now the [University of Washington Interactive Data Lab](http://idl.cs.washington.edu/)).
 
